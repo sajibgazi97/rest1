@@ -6,6 +6,12 @@ body{
     align-items: center;
 }
 
+nav{
+    padding: 20px 0;
+    text-align: center;
+    background-color: white;
+}
+
 h1{
     font-size: 60px;
     color: white;
